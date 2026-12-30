@@ -1,0 +1,82 @@
+[
+ {
+  "id": "v01",
+  "text": "Au Cameroun, près de trois adultes diabétiques sur quatre ne le savent pas !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05,
+  "asr": "Au Cameroon, près de trois adultes diabétiques sur quatre ne le savent pas !"
+ },
+ {
+  "id": "v02",
+  "text": "Pour comprendre, suivons un sucre.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v03",
+  "text": "Du riz, du plantain, du manioc : la digestion en tire du glucose, qui passe dans le sang.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05,
+  "asr": "Du riz, du plantain, du manioque : la digestion en tir du glucose, qui passe dans le sang."
+ },
+ {
+  "id": "v04",
+  "text": "C'est un carburant ! Et le cerveau le brûle jour et nuit.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v05",
+  "text": "Le pancréas repère l'arrivage, et envoie l'insuline.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05,
+  "asr": "Le pancréa repère l'arrivage, et envoie l'insuline."
+ },
+ {
+  "id": "v06",
+  "text": "Au muscle, l'insuline ouvre les portes : le sucre entre, et devient énergie !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v07",
+  "text": "Le foie, lui, garde une réserve, et la libère entre les repas.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v08",
+  "text": "Mais si l'insuline manque, ou n'agit plus assez, les portes s'ouvrent à peine.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v09",
+  "text": "Le sucre s'entasse dans le sang. Quand cela dure, c'est le diabète.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v10",
+  "text": "Souvent, aucune alarme ne sonne. Pourtant, le cœur, les yeux, les reins et les nerfs s'abîment.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ },
+ {
+  "id": "v11",
+  "text": "Alors, dès trente-cinq ans, et même avant si vous êtes à risque, faites mesurer votre glycémie !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.05
+ }
+]

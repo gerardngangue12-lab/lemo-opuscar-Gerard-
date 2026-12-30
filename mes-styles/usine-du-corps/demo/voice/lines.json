@@ -1,0 +1,91 @@
+[
+ {
+  "id": "v01",
+  "text": "Versez de l'huile dans l'eau : elle flotte. Or votre sang, c'est surtout de l'eau !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07,
+  "asr": "Verser de l'huile dans l'eau : elle flotte. Or votre sang, c'est surtout de l'eau !"
+ },
+ {
+  "id": "v02",
+  "text": "Alors, comment la graisse voyage-t-elle ? En bateau !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07
+ },
+ {
+  "id": "v03",
+  "text": "Arachides, avocat, huile de palme : l'intestin charge la graisse sur de gros bateaux.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07,
+  "asr": "Arachide, avocat, huile de palme : l'intestin charge la graisse sur de gros bateaux."
+ },
+ {
+  "id": "v04",
+  "text": "Première escale : le cœur et les muscles. Pour le cœur, c'est le carburant préféré !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07
+ },
+ {
+  "id": "v05",
+  "text": "Le reste est mis en réserve, sous la peau et dans le ventre.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07
+ },
+ {
+  "id": "v06",
+  "text": "Le foie lance aussi ses bateaux, chargés de cholestérol. Nos cellules en ont besoin.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07,
+  "asr": "Le foie lance aussi ces bateaux, chargés de cholestérol. Nos cellules en ont besoin."
+ },
+ {
+  "id": "v07",
+  "text": "Mais s'ils sont trop nombreux, ils s'échouent dans la paroi des artères.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07
+ },
+ {
+  "id": "v08",
+  "text": "Le dépôt grossit pendant des années, sans douleur.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07
+ },
+ {
+  "id": "v08b",
+  "text": "Un jour, tout se bouche !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.0
+ },
+ {
+  "id": "v08c",
+  "text": "C'est l'infarctus, ou bien l'AVC !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.02
+ },
+ {
+  "id": "v09",
+  "text": "Dans une étude camerounaise, un adulte sur quatre avait trop de cholestérol. Presque aucun ne le savait !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07,
+  "asr": "Dans une étude camrounaise, un adulte sur quatre avait trop de cholestérol. Presque aucun ne le savait !"
+ },
+ {
+  "id": "v10",
+  "text": "Une prise de sang suffit. Adultes, faites doser votre cholestérol, au moins tous les cinq ans !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 1.07,
+  "asr": "Une prise de sang suffit. Adulte, faites doser votre cholestérol, au moins tous les cinq ans !"
+ }
+]
