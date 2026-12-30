@@ -22,4 +22,4 @@ One example among many. Don't reuse its story, arc, shots, props or timings.
 - **Logo**: traced from the supplied file with potrace and compared with it (0.02 % of pixels differ).
 - **Sound**: 100 BPM, swung makossa. The band loses a player every bar in the artery shot. `mots` in `son.py` clears the mix under « sang » and « AVC ».
 
-Medical sources and simplifications: `demo/FACTS.md`. Second example, with its source: `exemples/voyage-du-sucre/`.
+Medical sources and simplifications: `demo/FACTS.md`. Other examples, with their source: `exemples/voyage-du-sucre/`, `exemples/atelier-de-l-oeil/` (anatomy of the eye; source only, no audio or video).

@@ -87,8 +87,11 @@ Transitions happen inside the drawing: a liquid covering and leaving the frame, 
 - **Same place, years later.** Locked camera, clicking counter, damage growing. *Fits:* atherosclerosis, hypertension, kidney disease, tobacco.
 - **The dead stop.** Everything freezes, the band stops, then the name of the disease. *Fits:* heart attack, stroke, asthma attack, shock.
 - **Tested.** The four neighbours get their tick at the hospital. *Fits:* every ending that asks for a test, a vaccine or a check-up.
+- **Seen by the patient.** The street through the sick eye: the edges lose their ink line, then their colour. *Fits:* eye diseases, stroke, migraine.
 
 A new film chooses its own opening, signature shot and route. Two films of the series never share them. Only the hospital sign returns each time.
+
+Already used by film 3 (« L'atelier de l'œil »): the street upside down as opening, a horizontal route through a head in profile, the eyelid blink as a cut, one hundred eyes for the figure.
 
 ## 9. Medical rules
 

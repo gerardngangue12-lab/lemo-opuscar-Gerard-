@@ -1,0 +1,86 @@
+[
+ {
+  "id": "v01",
+  "text": "Au fond de votre œil, le monde est à l'envers !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v02",
+  "text": "Entrons, avec la lumière !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v03",
+  "text": "La cornée, c'est la vitre. Elle concentre la lumière !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v04",
+  "text": "L'iris, c'est le rideau : il règle la lumière qui entre.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v05",
+  "text": "Le cristallin fait la mise au point !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v06",
+  "text": "La rétine capte l'image, à l'envers, et la change en signaux.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v07",
+  "text": "Le nerf optique les porte au cerveau. Et là, vous voyez à l'endroit !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v08",
+  "text": "À l'avant de l'œil, un liquide coule sans cesse.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v09",
+  "text": "S'il s'évacue mal, la pression monte, et peut abîmer le nerf.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v10",
+  "text": "Souvent sans douleur, la vue s'efface par les bords.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v11",
+  "text": "C'est le glaucome !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v11b",
+  "text": "Ce qui est perdu ne revient pas.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v12",
+  "text": "Dans une étude au Ghana, quatre-vingt-dix-sept malades sur cent ne le savaient pas !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ },
+ {
+  "id": "v13",
+  "text": "Vu à temps, il se freine. Dès quarante ans, faites examiner vos yeux !",
+  "voice": "ff_siwis",
+  "lang": "fr-fr"
+ }
+]
