@@ -92,6 +92,7 @@ Transitions happen inside the drawing: a liquid covering and leaving the frame, 
 A new film chooses its own opening, signature shot and route. Two films of the series never share them. Only the hospital sign returns each time.
 
 Already used by film 3 (« L'atelier de l'œil »): the street upside down as opening, a horizontal route through a head in profile, the eyelid blink as a cut, one hundred eyes for the figure.
+Already used by film 4 (« Les sept bidons »): seven 20-litre jerrycans and one bottle as opening, a looping route (down with the waste, back up with the water), the same yard while the jerrycans vanish as the signature shot, ten neighbours who turn their backs for the figure.
 
 ## 9. Medical rules
 
