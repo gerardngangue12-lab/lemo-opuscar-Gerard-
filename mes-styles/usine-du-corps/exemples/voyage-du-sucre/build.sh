@@ -7,4 +7,3 @@ P=$(cd "$(dirname "$0")" && pwd); LIB=${LIB:-$(cd "$P/../../../.." && pwd)}; OUT
 .venv/bin/python "$P/mix.py"
 node core/render/video.mjs "$P" --size 1080x1920 --fps 24 --workers "${WORKERS:-3}" --out "$OUT/video.mp4"
 sh core/render/mux.sh "$OUT/video.mp4" "$OUT/mix.wav" "$OUT/$NOM.mp4" 24 1
-ffmpeg -v error -y -i "$OUT/$NOM.mp4" -vf scale=720:1280 -c:v libx264 -crf 25 -preset slow -c:a aac -b:a 128k -movflags +faststart "$OUT/$NOM-leger.mp4"
