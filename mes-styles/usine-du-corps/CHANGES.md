@@ -14,6 +14,6 @@ The decisions come from two films made for the hospital (sugar, 29 Dec 2026; fat
 | 4 Subtitles | two languages, one line each | one language, 1–3 lines, larger | read on a phone, sound off |
 | 6 Camera | horizontal truck, great pull-back as ending | vertical route, locked shot for the damage, pull-back for the consequence | portrait frame |
 | 7 Score | production-line march | bikutsi and makossa colours | the audience |
-| 7 Voice | optional, calm | present, warm and brisk | the user's request |
+| 7 Voice | optional, calm | present, warm and brisk; since 30 Dec 2026 the owner's own voice, « Dr NutriMed » (private, not stored here) | the user's request |
 | 9 Medical rules | none | sources, labelled numbers, one action, physician review | patient information |
 | 11 Ending | nameplate or lit line | hospital sign with logo and full name | the user's request |

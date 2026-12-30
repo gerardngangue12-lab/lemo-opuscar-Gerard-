@@ -76,7 +76,7 @@ Transitions happen inside the drawing: a liquid covering and leaving the frame, 
 - **Score**: original, warm, small and danceable, from bikutsi (12/8) to slow makossa (4/4), 100–120 BPM: lamellophone, marimba, plucked double bass, shaker, log drum, congas, a clarinet for the tune, glockenspiel for good news. Each station adds an instrument.
 - **The failure empties the band**: minor, fewer and fewer players, then a full stop. At least two real silences; the longest sits right after the failure and before its name is spoken.
 - **Foley** on every visible action: water, chains, wood, knocks, ignition, heart, bubbles. Procedural, short, on the frame.
-- **Voice**: French, female, warm and brisk (Kokoro `ff_siwis`, speed about 1.0–1.07, brightened and compressed). Short spoken sentences, about 42 s of speech in 60 s. Clear the mix around key medical words. Write numbers and acronyms so that the voice says them right, then check by transcription.
+- **Voice**: French, the owner's own voice, « Dr NutriMed », kept in a private repository; how to get it, use it and mix it is in [`voix/LISEZMOI.md`](voix/LISEZMOI.md). **Never commit that voice, or a film that carries it, to this public repository**, and tell viewers that it is AI-generated. Without access to it, say so and ask; the fallback is Kokoro `ff_siwis` (speed about 1.0–1.07), which `test.mp4` uses. Warm and brisk either way. Short spoken sentences, about 42 s of speech in 60 s. Clear the mix around key medical words. Write numbers and acronyms so that the voice says them right, then check by transcription.
 - **Mix**: voice 6–7 dB over the music, −14 LUFS, true peak ≤ −1 dB.
 
 ## 8. Native moves
