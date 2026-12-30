@@ -1,0 +1,92 @@
+[
+ {
+  "id": "v01",
+  "text": "Un pneu trop gonflé ? À l'œil, vous ne voyez rien !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v02",
+  "text": "Il faut mesurer. Vos artères, c'est pareil !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v03",
+  "text": "Votre cœur bat cent mille fois par jour.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v04",
+  "text": "À chaque coup, il pousse. Cette poussée, c'est la tension !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v05",
+  "text": "Sans elle, rien n'arrive au cerveau.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v06",
+  "text": "Deux chiffres : le cœur pousse, puis il se relâche.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v07",
+  "text": "À partir de quatorze, neuf, c'est trop.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v08",
+  "text": "Vous ne sentez rien. Mais vos artères durcissent.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v09",
+  "text": "Cerveau, cœur, yeux, reins : tout s'abîme.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v10",
+  "text": "Un jour, une artère se bouche. Ou elle éclate.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v11",
+  "text": "C'est l'AVC, l'attaque au cerveau.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v12",
+  "text": "En ville, au Cameroun, presque un adulte sur trois est touché.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v13",
+  "text": "La plupart ne le savaient pas !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v14",
+  "text": "Moins de sel, de la marche, un suivi : ça se contrôle !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v15",
+  "text": "C'est rapide et sans douleur. Faites mesurer votre tension !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ }
+]

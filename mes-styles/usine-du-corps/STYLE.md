@@ -94,6 +94,10 @@ A new film chooses its own opening, signature shot and route. Two films of the s
 Already used by film 3 (« L'atelier de l'œil »): the street upside down as opening, a horizontal route through a head in profile, the eyelid blink as a cut, one hundred eyes for the figure.
 Already used by film 4 (« Les sept bidons »): seven 20-litre jerrycans and one bottle as opening, a looping route (down with the waste, back up with the water), the same yard while the jerrycans vanish as the signature shot, ten neighbours who turn their backs for the figure.
 
+Already used by film 5 (« Le bon gonflage », blood pressure): two identical tyres and two gauges as opening, a tyre ring that becomes an artery ring, one 72-beat pulse under picture and music, an artery ring that divides into four organs as the signature shot, three moto-taxis for the figure.
+
+Already used by film 6 (« Le secret de l'estomac », digestion): a grill and the question « why doesn't it digest itself? » as opening, a route down to the colon then straight back up to the stomach, the gut wall unfolded like a pagne to 30 m² with adults to scale as the signature shot, a seven-seat bus for the figure, masons who keep re-coating the mucus.
+
 ## 9. Medical rules
 
 - **Facts before script.** Every statement goes into `FACTS.md` with its source, what was actually read, and what the metaphor simplifies. International guidelines (WHO, IDF, learned societies) first, checked for a newer edition on the day of production.

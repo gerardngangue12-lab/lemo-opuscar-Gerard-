@@ -1,0 +1,92 @@
+[
+ {
+  "id": "v01",
+  "text": "Votre estomac digère la viande.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v02",
+  "text": "Alors pourquoi ne se digère-t-il pas lui-même ?",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v03",
+  "text": "Suivons une bouchée ! Les dents broient, la salive mouille.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v04",
+  "text": "Une vague de muscles la pousse vers le bas.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v05",
+  "text": "Dans l'estomac, un bain d'acide la brasse des heures.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v06",
+  "text": "Et voici le secret : une couche de mucus protège la paroi !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v07",
+  "text": "Puis l'intestin. Bile et pancréas découpent tout, très fin.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v08",
+  "text": "Sa paroi est plissée comme un pagne. Dépliée : trente mètres carrés !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v09",
+  "text": "Le sang emporte l'énergie. Le côlon récupère l'eau.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v10",
+  "text": "Mais parfois, la couche se troue.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v11",
+  "text": "Une bactérie, ou des anti-inflammatoires pris sans avis.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v12",
+  "text": "L'acide attaque la chair. C'est l'ulcère.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v13",
+  "text": "Au Cameroun, plus d'une personne testée sur deux a cette bactérie.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v14",
+  "text": "Douleur qui revient ? Selles noires ? N'attendez pas !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v15",
+  "text": "Un ulcère, ça se soigne. Consultez !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ }
+]

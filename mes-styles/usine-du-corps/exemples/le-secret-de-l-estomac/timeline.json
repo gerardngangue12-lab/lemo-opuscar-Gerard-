@@ -1,0 +1,721 @@
+{
+ "voice": [
+  {
+   "id": "v01",
+   "t": 0.55,
+   "dur": 2.02
+  },
+  {
+   "id": "v02",
+   "t": 3.12,
+   "dur": 2.91
+  },
+  {
+   "id": "v03",
+   "t": 7.08,
+   "dur": 3.67
+  },
+  {
+   "id": "v04",
+   "t": 11.5,
+   "dur": 2.8
+  },
+  {
+   "id": "v05",
+   "t": 15.15,
+   "dur": 3.42
+  },
+  {
+   "id": "v06",
+   "t": 19.37,
+   "dur": 3.56
+  },
+  {
+   "id": "v07",
+   "t": 23.88,
+   "dur": 3.79
+  },
+  {
+   "id": "v08",
+   "t": 28.42,
+   "dur": 4.18
+  },
+  {
+   "id": "v09",
+   "t": 33.4,
+   "dur": 3.29
+  },
+  {
+   "id": "v10",
+   "t": 37.59,
+   "dur": 2.16
+  },
+  {
+   "id": "v11",
+   "t": 40.3,
+   "dur": 3.6
+  },
+  {
+   "id": "v12",
+   "t": 45.69,
+   "dur": 2.65
+  },
+  {
+   "id": "v13",
+   "t": 49.25,
+   "dur": 4.24
+  },
+  {
+   "id": "v14",
+   "t": 54.29,
+   "dur": 3.09
+  },
+  {
+   "id": "v15",
+   "t": 58.08,
+   "dur": 2.22
+  }
+ ],
+ "subs": [
+  {
+   "t0": 0.55,
+   "t1": 2.53,
+   "text": "Votre estomac|digère la viande.",
+   "n": null
+  },
+  {
+   "t0": 3.12,
+   "t1": 5.99,
+   "text": "Alors pourquoi|ne se digère-t-il pas lui-même ?",
+   "n": null
+  },
+  {
+   "t0": 7.08,
+   "t1": 8.37,
+   "text": "Suivons une bouchée !",
+   "n": 1
+  },
+  {
+   "t0": 8.41,
+   "t1": 10.71,
+   "text": "Les dents broient,|la salive mouille.",
+   "n": 1
+  },
+  {
+   "t0": 11.5,
+   "t1": 14.26,
+   "text": "Une vague de muscles|la pousse vers le bas.",
+   "n": 2
+  },
+  {
+   "t0": 15.15,
+   "t1": 18.53,
+   "text": "Dans l'estomac, un bain d'acide|la brasse des heures.",
+   "n": 3
+  },
+  {
+   "t0": 19.37,
+   "t1": 20.56,
+   "text": "Et voici le secret :",
+   "n": 3
+  },
+  {
+   "t0": 20.6,
+   "t1": 22.89,
+   "text": "une couche de mucus|protège la paroi !",
+   "n": 3
+  },
+  {
+   "t0": 23.88,
+   "t1": 27.63,
+   "text": "Puis l'intestin. Bile et pancréas|découpent tout, très fin.",
+   "n": 4
+  },
+  {
+   "t0": 28.42,
+   "t1": 30.59,
+   "text": "Sa paroi est plissée|comme un pagne.",
+   "n": 4
+  },
+  {
+   "t0": 30.63,
+   "t1": 32.56,
+   "text": "Dépliée :|trente mètres carrés !",
+   "n": 4
+  },
+  {
+   "t0": 33.4,
+   "t1": 35.07,
+   "text": "Le sang emporte l'énergie.",
+   "n": 5
+  },
+  {
+   "t0": 35.11,
+   "t1": 36.65,
+   "text": "Le côlon récupère l'eau.",
+   "n": 5
+  },
+  {
+   "t0": 37.59,
+   "t1": 39.71,
+   "text": "Mais parfois, la couche se troue.",
+   "n": null
+  },
+  {
+   "t0": 40.3,
+   "t1": 43.85,
+   "text": "Une bactérie,|ou des anti-inflammatoires|pris sans avis.",
+   "n": null
+  },
+  {
+   "t0": 45.69,
+   "t1": 48.31,
+   "text": "L'acide attaque la chair.|C'est l'ulcère.",
+   "n": null
+  },
+  {
+   "t0": 49.25,
+   "t1": 53.45,
+   "text": "Au Cameroun, plus d'une personne|testée sur deux|a cette bactérie.",
+   "n": null
+  },
+  {
+   "t0": 54.29,
+   "t1": 56.41,
+   "text": "Douleur qui revient ?|Selles noires ?",
+   "n": null
+  },
+  {
+   "t0": 56.45,
+   "t1": 57.34,
+   "text": "N'attendez pas !",
+   "n": null
+  },
+  {
+   "t0": 58.08,
+   "t1": 60.26,
+   "text": "Un ulcère, ça se soigne.|Consultez !",
+   "n": null
+  }
+ ],
+ "words": {
+  "v01": [
+   [
+    "Votre",
+    0.55
+   ],
+   [
+    "estomac",
+    0.93
+   ],
+   [
+    "digère",
+    1.43
+   ],
+   [
+    "la",
+    1.88
+   ],
+   [
+    "viande.",
+    2.07
+   ]
+  ],
+  "v02": [
+   [
+    "Alors",
+    3.12
+   ],
+   [
+    "pourquoi",
+    3.5
+   ],
+   [
+    "ne",
+    4.07
+   ],
+   [
+    "se",
+    4.26
+   ],
+   [
+    "digère-t-il",
+    4.46
+   ],
+   [
+    "pas",
+    5.21
+   ],
+   [
+    "lui-même",
+    5.47
+   ]
+  ],
+  "v03": [
+   [
+    "Suivons",
+    7.08
+   ],
+   [
+    "une",
+    7.59
+   ],
+   [
+    "bouchée",
+    7.84
+   ],
+   [
+    "Les",
+    8.35
+   ],
+   [
+    "dents",
+    8.6
+   ],
+   [
+    "broient,",
+    8.98
+   ],
+   [
+    "la",
+    9.55
+   ],
+   [
+    "salive",
+    9.74
+   ],
+   [
+    "mouille.",
+    10.18
+   ]
+  ],
+  "v04": [
+   [
+    "Une",
+    11.5
+   ],
+   [
+    "vague",
+    11.76
+   ],
+   [
+    "de",
+    12.14
+   ],
+   [
+    "muscles",
+    12.33
+   ],
+   [
+    "la",
+    12.83
+   ],
+   [
+    "pousse",
+    13.03
+   ],
+   [
+    "vers",
+    13.47
+   ],
+   [
+    "le",
+    13.79
+   ],
+   [
+    "bas.",
+    13.98
+   ]
+  ],
+  "v05": [
+   [
+    "Dans",
+    15.15
+   ],
+   [
+    "l'estomac,",
+    15.47
+   ],
+   [
+    "un",
+    16.16
+   ],
+   [
+    "bain",
+    16.35
+   ],
+   [
+    "d'acide",
+    16.67
+   ],
+   [
+    "la",
+    17.17
+   ],
+   [
+    "brasse",
+    17.37
+   ],
+   [
+    "des",
+    17.81
+   ],
+   [
+    "heures.",
+    18.07
+   ]
+  ],
+  "v06": [
+   [
+    "Et",
+    19.37
+   ],
+   [
+    "voici",
+    19.56
+   ],
+   [
+    "le",
+    19.94
+   ],
+   [
+    "secret",
+    20.14
+   ],
+   [
+    "une",
+    20.58
+   ],
+   [
+    "couche",
+    20.84
+   ],
+   [
+    "de",
+    21.28
+   ],
+   [
+    "mucus",
+    21.47
+   ],
+   [
+    "protège",
+    21.85
+   ],
+   [
+    "la",
+    22.36
+   ],
+   [
+    "paroi",
+    22.55
+   ]
+  ],
+  "v07": [
+   [
+    "Puis",
+    23.88
+   ],
+   [
+    "l'intestin.",
+    24.2
+   ],
+   [
+    "Bile",
+    24.95
+   ],
+   [
+    "et",
+    25.27
+   ],
+   [
+    "pancréas",
+    25.46
+   ],
+   [
+    "découpent",
+    26.03
+   ],
+   [
+    "tout,",
+    26.66
+   ],
+   [
+    "très",
+    27.04
+   ],
+   [
+    "fin.",
+    27.35
+   ]
+  ],
+  "v08": [
+   [
+    "Sa",
+    28.42
+   ],
+   [
+    "paroi",
+    28.62
+   ],
+   [
+    "est",
+    29.0
+   ],
+   [
+    "plissée",
+    29.25
+   ],
+   [
+    "comme",
+    29.76
+   ],
+   [
+    "un",
+    30.14
+   ],
+   [
+    "pagne.",
+    30.33
+   ],
+   [
+    "Dépliée",
+    30.77
+   ],
+   [
+    "trente",
+    31.28
+   ],
+   [
+    "mètres",
+    31.72
+   ],
+   [
+    "carrés",
+    32.16
+   ]
+  ],
+  "v09": [
+   [
+    "Le",
+    33.4
+   ],
+   [
+    "sang",
+    33.6
+   ],
+   [
+    "emporte",
+    33.91
+   ],
+   [
+    "l'énergie.",
+    34.42
+   ],
+   [
+    "Le",
+    35.11
+   ],
+   [
+    "côlon",
+    35.3
+   ],
+   [
+    "récupère",
+    35.68
+   ],
+   [
+    "l'eau.",
+    36.25
+   ]
+  ],
+  "v10": [
+   [
+    "Mais",
+    37.59
+   ],
+   [
+    "parfois,",
+    37.91
+   ],
+   [
+    "la",
+    38.47
+   ],
+   [
+    "couche",
+    38.67
+   ],
+   [
+    "se",
+    39.11
+   ],
+   [
+    "troue.",
+    39.3
+   ]
+  ],
+  "v11": [
+   [
+    "Une",
+    40.3
+   ],
+   [
+    "bactérie,",
+    40.55
+   ],
+   [
+    "ou",
+    41.18
+   ],
+   [
+    "des",
+    41.37
+   ],
+   [
+    "anti-inflammatoires",
+    41.63
+   ],
+   [
+    "pris",
+    42.88
+   ],
+   [
+    "sans",
+    43.2
+   ],
+   [
+    "avis.",
+    43.51
+   ]
+  ],
+  "v12": [
+   [
+    "L'acide",
+    45.69
+   ],
+   [
+    "attaque",
+    46.2
+   ],
+   [
+    "la",
+    46.7
+   ],
+   [
+    "chair.",
+    46.9
+   ],
+   [
+    "C'est",
+    47.34
+   ],
+   [
+    "l'ulcère.",
+    47.72
+   ]
+  ],
+  "v13": [
+   [
+    "Au",
+    49.25
+   ],
+   [
+    "Cameroun,",
+    49.44
+   ],
+   [
+    "plus",
+    50.07
+   ],
+   [
+    "d'une",
+    50.39
+   ],
+   [
+    "personne",
+    50.77
+   ],
+   [
+    "testée",
+    51.33
+   ],
+   [
+    "sur",
+    51.77
+   ],
+   [
+    "deux",
+    52.03
+   ],
+   [
+    "a",
+    52.35
+   ],
+   [
+    "cette",
+    52.48
+   ],
+   [
+    "bactérie.",
+    52.86
+   ]
+  ],
+  "v14": [
+   [
+    "Douleur",
+    54.29
+   ],
+   [
+    "qui",
+    54.79
+   ],
+   [
+    "revient",
+    55.05
+   ],
+   [
+    "Selles",
+    55.55
+   ],
+   [
+    "noires",
+    55.99
+   ],
+   [
+    "N'attendez",
+    56.44
+   ],
+   [
+    "pas",
+    57.13
+   ]
+  ],
+  "v15": [
+   [
+    "Un",
+    58.08
+   ],
+   [
+    "ulcère,",
+    58.28
+   ],
+   [
+    "ça",
+    58.78
+   ],
+   [
+    "se",
+    58.97
+   ],
+   [
+    "soigne.",
+    59.17
+   ],
+   [
+    "Consultez",
+    59.67
+   ]
+  ]
+ }
+}
