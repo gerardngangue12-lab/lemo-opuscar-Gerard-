@@ -5,12 +5,12 @@ OUT=os.environ.get('OUT') or H+'/out'
 import soundfile as sf
 L={l['id']:l for l in json.load(open(H+'/voice/lines.json'))}
 W=json.load(open(H+'/voice/words.json'))
-PAUSE=dict(v01=.55,v02=.55,v03=1.05,v04=.75,v05=.85,v06=.8,v07=.95,v08=.75,v09=.8,v10=.9,v11=.55,v12=1.8,v13=.9,v14=.8,v15=.7)   # silence avant chaque réplique ; l'image et la musique suivent
+PAUSE=dict(v01=.55,v02=.55,v03=0.85,v04=.75,v05=0.60,v06=0.65,v07=1.42,v08=0.90,v09=1.50,v10=0.82,v11=.55,v12=1.60,v13=1.63,v14=0.82,v15=1.67)   # silence avant chaque réplique ; l'image et la musique suivent
 START={};t=0
 for i,p in PAUSE.items(): START[i]=round(t+p,2);t=START[i]+sf.info(f'{OUT}/voice/{i}.wav').duration
 N=dict(v03=1,v04=2,v05=3,v06=3,v07=4,v08=4,v09=5)
 SUB=dict(
-v01=["Votre estomac|digère la viande."],
+v01=["Votre estomac|digère la viande !"],
 v02=["Alors pourquoi|ne se digère-t-il pas lui-même ?"],
 v03=["Suivons une bouchée !","Les dents broient,|la salive mouille."],
 v04=["Une vague de muscles|la pousse vers le bas."],
@@ -19,11 +19,11 @@ v06=["Et voici le secret :","une couche de mucus|protège la paroi !"],
 v07=["Puis l'intestin. Bile et pancréas|découpent tout, très fin."],
 v08=["Sa paroi est plissée|comme un pagne.","Dépliée :|trente mètres carrés !"],
 v09=["Le sang emporte l'énergie.","Le côlon récupère l'eau."],
-v10=["Mais parfois, la couche se troue."],
+v10=["Mais parfois, la couche est percée."],
 v11=["Une bactérie,|ou des anti-inflammatoires|pris sans avis."],
 v12=["L'acide attaque la chair.|C'est l'ulcère."],
-v13=["Au Cameroun, plus d'une personne|testée sur deux|a cette bactérie."],
-v14=["Douleur qui revient ?|Selles noires ?","N'attendez pas !"],
+v13=["Au Cameroun, plus d'une personne|testée sur deux a cette bactérie."],
+v14=["Une douleur qui revient ?|Des selles noires ?","N'attendez pas !"],
 v15=["Un ulcère, ça se soigne.|Consultez !"])
 n=lambda s:len(re.sub(r'\W','',s))
 def at(i,frac):   # instant où la fraction de caractères est atteinte, d'après les mots

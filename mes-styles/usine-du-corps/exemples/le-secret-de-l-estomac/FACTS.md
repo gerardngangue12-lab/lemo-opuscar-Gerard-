@@ -13,7 +13,7 @@ Dossier à relire par un médecin avant diffusion. Sources consultées le 30/12/
 | « Une bactérie, ou des anti-inflammatoires pris sans avis » | NIDDK, *Symptoms & Causes of Peptic Ulcers* (relu en septembre 2022) : *H. pylori* et anti-inflammatoires non stéroïdiens sont les deux causes les plus fréquentes. https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes | Page entière |
 | « Au Cameroun, plus d'une personne testée sur deux a cette bactérie » | Assokom Okoubalimba EV et coll., *PLOS Global Public Health*, 11 août 2026, doi 10.1371/journal.pgph.0006486 : 56,7 % (IC 95 % 51,1–62,1), environ 17 000 personnes, 46 études incluses. | Résumé et extraits |
 | « La plupart n'auront jamais d'ulcère » (écran) | Johns Hopkins Medicine, même page : la plupart des porteurs n'ont ni ulcère ni symptôme. | Extraits |
-| « Douleur qui revient ? Selles noires ? N'attendez pas » | NIDDK, même page : la douleur va et vient ; selles noires, sang vomi, douleur brutale : appeler ou consulter tout de suite. | Page entière |
+| « Une douleur qui revient ? Des selles noires ? N'attendez pas ! » | NIDDK, même page : la douleur va et vient ; selles noires, sang vomi, douleur brutale : appeler ou consulter tout de suite. | Page entière |
 | « Un ulcère, ça se soigne » | Johns Hopkins Medicine, même page : examens et traitements décrits. | Extraits |
 
 ## Limites et simplifications

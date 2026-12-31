@@ -72,7 +72,7 @@ function bouche(t) {
   for (let i = -1; i < 8; i++) { const x = i * 152 + 10, c = Math.abs(i - 3) * 16; dent(x, 640 - c - dy * .35, 146, 300, false); dent(x, 780 + c * .7 + dy, 146, 300, true); }
   shape(`M-80 ${f1(330 - dy * .35)}Q540 ${f1(440 - dy * .35)} 1160 ${f1(330 - dy * .35)}V-40H-80Z`, C.red, 6); shape(`M-80 ${f1(1130 + dy)}Q540 ${f1(990 + dy)} 1160 ${f1(1130 + dy)}V2000H-80Z`, C.red, 6);
   if (t > K.sal - .1) for (let i = 0; i < 16; i++) { const u = ((t - K.sal) * 1.5 + hash(i * 3.1)) % 1; if (t - K.sal < hash(i) * .3) continue; const x = i % 2 ? 60 + 330 * hash(i) : 700 + 330 * hash(i), y = 360 + 460 * u; shape(`M${f1(x)} ${f1(y - 34)}Q${f1(x + 24)} ${f1(y)} ${f1(x)} ${f1(y + 16)}Q${f1(x - 24)} ${f1(y)} ${f1(x)} ${f1(y - 34)}Z`, C.eau, 3.6); }
-  if (T > .3) plaque(84, 268, 'LA BOUCHE', null, { n: 1, size: 82, sh: '#3B0E0A' }); if (t > K.sal) saute(t, K.sal, 790, 1270, () => legende(-170, -34, 'LA SALIVE', C.eau, 62));
+  if (T > .3) plaque(84, 268, 'LA BOUCHE', null, { n: 1, size: 82, sh: '#3B0E0A' }); if (t > K.broie + .2) saute(t, K.broie + .2, 790, 1270, () => legende(-170, -34, 'LA SALIVE', C.eau, 62));
 }
 // ---------- 3. de l'oesophage à l'estomac ----------
 const OY = -2300;
@@ -111,7 +111,7 @@ function paroi(t, o = {}) {                               // o.trou = largeur du
   if (o.gens) o.gens();
 }
 function secret(t) {
-  paroi(t, { gens: () => { [[190, 0], [540, 1], [890, 0]].forEach(([x, f], i) => { macon(x, 1246, 2.35, t, i, { flip: f }); shape(`M${x + (f ? 70 : -104)} 1246v-46h40v46Z`, C.teal, 4); }); } }); if (t > K.muc - .1) { const y = lerp(-300, 236, Math.min(1.04, bounce(t - K.muc + .1))); panneau(112, y, 856, 186, C.teal, [['LE MUCUS', 134], ["il protège l'estomac de son propre acide", 36, 1, 600]], { sh: C.sun, chaine: C.ink }); }
+  paroi(t, { gens: () => { [[190, 0], [540, 1], [890, 0]].forEach(([x, f], i) => { macon(x, 1246, 2.35, t, i, { flip: f }); shape(`M${x + (f ? 70 : -104)} 1246v-46h40v46Z`, C.teal, 4); }); } }); if (t > K.muc - .1) { const y = lerp(-300, 236, Math.min(1.04, bounce(t - K.muc + .1))); panneau(112, y, 856, 186, C.teal, [['LE MUCUS', 134], ["protège de l'acide", 42, 1, 600]], { sh: C.sun, chaine: C.ink }); }
 }
 function panne(t) {
   const tr_ = .42 * ss(seg(t, K.troue, K.troue + .5)) + .28 * ss(seg(t, K.bact + .1, K.bact + .9)) + .3 * ss(seg(t, K.anti + .3, K.anti + 1.1)), cr = .28 * ss(seg(t, K.creux, K.creux + 1)) + .72 * ss(seg(t, K.att, K.ulc)), stop = t > K.anti + .2;
@@ -129,7 +129,7 @@ function intestin(t) {
   // les tuyères de la bile et du pancréas
   [[330, 'BILE', C.teal, K.bile], [700, 'PANCRÉAS', C.cream, K.panc]].forEach(([x, s, col, a], i) => { const q = pose(t, a - .15); if (q === null) return; gr(`translate(0 ${f1(q)})`, () => { shape(R(x - 26, 440, 52, 106), MORT, 4.6); shape(R(x - 42, 526, 84, 34, 5), NOIR, 4.4); const w = tw(s, 72, 900, 'BSD') + 64; shadow(R(x - w / 2, 408, w, 100, 6), 8, 7, C.groundD); shape(R(x - w / 2, 408, w, 100, 6), C.cream, 4.6); fillOnly(R(x - w / 2 + 12, 420, w - 24, 12, 3), col === C.cream ? C.sun : col); txt(x, 491, s, 70, { w: 900, anchor: 'middle', ls: 1.5 }); }); if (t > a + .05) for (let j = 0; j < 6; j++) { const u = (t * 2.2 + j / 6) % 1; shape(E(x + (hash(j) - .5) * 40, 572 + 150 * u, 11, 15), col, 3); } });
   const pas = 150, v = t * 250; for (let i = 0; i < 20; i++) { const s = (v + i * pas) % (20 * pas) - 100; if (s < 0 || s > L[L.length - 1]) continue; const [x, y] = along(pts, L, s), n = (t > K.bile && s > 410 ? 1 : 0) + (t > K.panc && s > 780 ? 1 : 0); if (n === 0) morceau(x, y, 46, i * 40, i); else if (n === 1) for (let j = 0; j < 4; j++) morceau(x + (j % 2 ? 27 : -27), y + (j < 2 ? -25 : 25), 21, j * 80, j); else for (let j = 0; j < 12; j++) { const a = j * 2.4, r = 14 * Math.sqrt(j + .4); fillOnly(E(x + Math.cos(a) * r * 1.2, y + Math.sin(a) * r, 8), C.sun); } }
-  plaque(84, 256, "L'INTESTIN", null, { n: 4, size: 78, sh: C.groundD }); if (t > K.fin) saute(t, K.fin, 540, 1244, () => { panneau(-300, -62, 600, 124, C.sun, [['TRÈS, TRÈS FIN', 104]], { libre: true }); });
+  plaque(84, 256, "L'INTESTIN", null, { n: 4, size: 78, sh: C.groundD });
 }
 // ---------- 6. plan signature : la paroi dépliée comme un pagne ----------
 function pagne(t) {
@@ -139,7 +139,7 @@ function pagne(t) {
   trait(`M${f1(x0)} ${y0}V${f1(y0 + h + dy(0))}` + Array.from({ length: N }, (_, i) => `L${f1(x0 + (i + 1) * bw)} ${f1(y0 + h + dy(i + 1))}`).join('') + `V${y0}`, 5, C.ink);
   // à l'échelle : 152 px pour un mètre, des adultes de 1,70 m
   const s = 3.36; for (const f of [0, 1]) { const x = f ? x0 + W + lerp(60, -36, u) : x0 - lerp(60, -36, u), w = u > 0 && u < 1 ? 12 * Math.sin(t * 13) : 0; worker(x, 1262, { s, cap: f ? C.teal : C.sun, flip: !!f, walk: w, front: [140, -30], back: [128, -52] }); }
-  if (t > K.m2) saute(t, K.m2, 540, 780, () => { shadow(R(-330, -150, 660, 300, 8), 12, 10, C.redD); shape(R(-330, -150, 660, 300, 8), C.cream, 5); txt(0, 58, '30 m²', 236, { w: 900, anchor: 'middle', ls: 2 }); txt(0, 118, 'environ, chez un adulte · étude de 2014', 32, { fam: FONT.sans, w: 600, anchor: 'middle' }); }); else if (t > K.pag) saute(t, K.pag, 540, 294, () => panneau(-380, -62, 760, 124, C.sun, [['PLISSÉE COMME UN PAGNE', 100]], { libre: true, sh: C.wallS }));
+  if (t > K.m2) saute(t, K.m2, 540, 780, () => { shadow(R(-330, -150, 660, 300, 8), 12, 10, C.redD); shape(R(-330, -150, 660, 300, 8), C.cream, 5); txt(0, 58, '30 m²', 236, { w: 900, anchor: 'middle', ls: 2 }); txt(0, 118, 'environ · étude de 2014', 42, { fam: FONT.sans, w: 600, anchor: 'middle' }); }); else if (t > K.pagne - .05) saute(t, K.pagne - .05, 540, 294, () => panneau(-380, -62, 760, 124, C.sun, [['COMME UN PAGNE', 100]], { libre: true, sh: C.wallS }));
 }
 // ---------- 7. le sang prend l'énergie, le côlon reprend l'eau ----------
 function recolte(t) {
@@ -158,15 +158,16 @@ function car(t) {
     for (let i = 0; i < 7; i++) { const x = 78 + i * 129; shape(R(x, 712, 116, 190, 8), C.groundL, 4.6); clip(R(x + 3, 715, 110, 184, 6), () => gr(`translate(${x + 58} ${930}) scale(.62)`, () => { personne([0, 1, 2, 3, 1, 0, 3][i], 0, 0, t + i, () => {}); visage(t + i * .7, i); })); shape(R(x, 712, 116, 190, 8), null, 4.6); }
     [0, 2, 3, 5].forEach((i, j) => { const a = K.pers + j * .17; saute(t, a, 136 + i * 129, 978, () => { shape(E(0, 0, 58), C.cream, 4.6); bacterie(-10, 0, .56, t + j, 0); }); });
     shape(E(1012, 1140, 22), C.sunL, 4.4); shape(R(400, 1108, 260, 74, 5), C.cream, 4.4); txt(530, 1164, 'BON VOYAGE', 50, { w: 900, anchor: 'middle', ls: 1 }); }); for (const x of [230, 830]) { shape(E(X + x, 1214, 86), NOIR, 5); shape(E(X + x, 1214, 44), C.wallS, 4.4); for (let i = 0; i < 5; i++) { const a = t * 8 + i * 1.257; fillOnly(E(X + x + Math.cos(a) * 26, 1214 + Math.sin(a) * 26, 6), C.ink); } }
-  const y = lerp(-300, 236, Math.min(1.04, bounce(t - K.car - .1))); if (t > K.nuance) panneau(84, y, 912, 214, C.teal, [["LA PLUPART N'AURONT PAS D'ULCÈRE", 126], ['La bactérie seule ne suffit pas.', 38, 1, 600]], { sh: C.wallS, chaine: C.ink }); else panneau(84, y, 912, 214, C.red, [["PLUS D'1 PERSONNE TESTÉE SUR 2", 126], ['Cameroun · environ 17 000 personnes · synthèse de 2026', 33, 1, 600]], { sh: C.wallS, chaine: C.ink });
+  const y = lerp(-300, 236, Math.min(1.04, bounce(t - K.car - .1))); panneau(84, y, 912, 214, C.red, [["PLUS D'1 PERSONNE TESTÉE SUR 2", 126], ['Cameroun · 46 études réunies · 2026', 42, 1, 600]], { sh: C.wallS, chaine: C.ink });
+  if (t > K.car + .35) saute(t, K.car + .35, 540, 500, () => { shadow(R(-400, -38, 800, 76, 6), 8, 7, C.wallS); shape(R(-400, -38, 800, 76, 6), C.teal, 4.6); txt(0, 15, "La plupart n'auront jamais d'ulcère.", 42, { fam: FONT.sans, w: 800, anchor: 'middle', fill: C.cream }); });
 }
 // ---------- 9. les signes ----------
 function signes(t) {
   fillOnly(R(-60, -10, 1300, 1940), C.ground); shape(R(-60, 250, 1300, 1010), C.wall, 5); fillOnly(R(-60, 1130, 1300, 128), C.wallD); line([[-60, 1130], [1240, 1130]], 4.6); shape(R(-60, 1250, 1300, 30, 3), C.blush, 4.6);
   const P = Math.abs(Math.sin(t * 5.2)); gr('translate(300 1252) scale(1.75)', () => { personne(3, 0, 0, t, () => {}); visage(t, 3, { mal: 1 }); }); for (let i = 0; i < 3; i++) { const u = (t * 1.1 + i / 3) % 1; trait(E(300, 1140, 30 + 90 * u, 24 + 70 * u), 9 * (1 - u) + 2, C.red, `opacity="${f1((1 - u) * 100) / 100}"`); } shape(E(300, 1140, 30 + 8 * P, 24 + 7 * P), C.red, 4.6);
   if (t > K.selles - .3) { const u = eo(seg(t, K.selles - .3, K.selles)); gr(`translate(${f1((1 - u) * 600)} 0)`, () => { shape(R(620, 660, 350, 592, 4), C.blushD, 5); shape(R(646, 686, 298, 566, 3), C.tealL, 4.6); shape(R(722, 736, 146, 92, 5), C.cream, 4.4); txt(795, 810, 'WC', 76, { w: 900, anchor: 'middle', ls: 2 }); shape(E(910, 980, 13), C.sun, 4); saute(t, K.selles + .05, 795, 1010, () => { const q = 1 + .05 * Math.sin(t * 10); gr(`scale(${f1(q * 100) / 100})`, () => { shape('M0 -96L104 84H-104Z', C.red, 6); fillOnly(R(-11, -36, 22, 66, 8), C.cream); fillOnly(E(0, 56, 12), C.cream); }); }); }); }
-  if (t > K.nat) saute(t, K.nat, 540, 330, () => { shadow(R(-440, -90, 880, 180, 7), 11, 9, C.groundD); shape(R(-440, -90, 880, 180, 7), C.red, 5); txt(0, 54, "N'ATTENDEZ PAS", ajuste("N'ATTENDEZ PAS", 790, 156, 3), { w: 900, anchor: 'middle', ls: 3, fill: C.cream }); });
-  else { panneau(60, 256, 500, 152, C.sun, [['DOULEUR', 72], ['QUI REVIENT ?', 72]], { libre: true, sh: C.wallS }); if (t > K.selles) saute(t, K.selles, 795, 332, () => panneau(-175, -76, 350, 152, C.red, [['SELLES', 72], ['NOIRES ?', 72]], { libre: true, sh: C.wallS })); }
+  if (t > K.nat) saute(t, K.nat, 540, 530, () => { shadow(R(-440, -90, 880, 180, 7), 11, 9, C.groundD); shape(R(-440, -90, 880, 180, 7), C.red, 5); txt(0, 54, "N'ATTENDEZ PAS", ajuste("N'ATTENDEZ PAS", 790, 156, 3), { w: 900, anchor: 'middle', ls: 3, fill: C.cream }); });
+  { panneau(60, 256, 500, 152, C.sun, [['DOULEUR', 72], ['QUI REVIENT ?', 72]], { libre: true, sh: C.wallS }); if (t > K.selles) saute(t, K.selles, 795, 332, () => panneau(-175, -76, 350, 152, C.red, [['SELLES', 72], ['NOIRES ?', 72]], { libre: true, sh: C.wallS })); }
 }
 // ---------- 10. l'hôpital ----------
 const PX = [150, 410, 670, 930];
@@ -189,11 +190,11 @@ function pile(t, a, S, sens, d = .22) {                   // les plans sont empi
 const tombe = (t, a, s1, s2) => pile(t, a, [s1, s2], 1);
 function regler() {
   const W = TL.words, nu = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe'), mot = (i, r) => { const w = W[i].find(w => r.test(nu(w[0]))); if (!w) throw Error('mot absent ' + i + r); return w[1]; };
-  K = { dig: mot('v01', /dig/) - .1, quest: V('v02') - .15, lui: mot('v02', /meme/) - .25 }; K.prend = V('v02') + .5; K.croque = FIN('v02') + .1; K.bouche = Math.min(K.croque + .45, V('v03') - .15); K.broie = mot('v03', /dent/) - .1; K.sal = mot('v03', /saliv/) - .05;
-  K.oeso = V('v04') - .35; K.vague = mot('v04', /muscl/); K.chute = FIN('v04') + .15; K.bain = mot('v05', /bain/) - .1; K.push = V('v06') + .1; K.muc = mot('v06', /mucus/) - .1; K.paroi = mot('v06', /secret/) + .2;
-  K.intest = V('v07') - .4; K.bile = mot('v07', /bile/); K.panc = mot('v07', /pancr/); K.fin = mot('v07', /fin/) - .1; K.pagne = V('v08') - .38; K.pag = mot('v08', /plis/); K.depl = mot('v08', /depl/) - .15; K.m2 = mot('v08', /trente|30/) - .05;
-  K.rec = V('v09') - .4; K.col = V('v09') + .95; K.retour = V('v10') - .5; K.troue = mot('v10', /trou/) - .1; K.bact = mot('v11', /bact/) - .15; K.anti = mot('v11', /anti/) - .1; K.creux = FIN('v11') + .35; K.att = mot('v12', /attaq/) - .1; K.ulc = mot('v12', /ulc/) - .15;
-  K.car = V('v13') - .4; K.pers = mot('v13', /plus/); K.nuance = FIN('v13') + .1; K.signes = V('v14') - .4; K.selles = mot('v14', /selle/) - .1; K.nat = mot('v14', /attend/) - .3; K.hop = V('v15') - .4; K.soin = V('v15') + .1; K.exam = mot('v15', /consult/) - .1;
+  K = { dig: mot('v01', /dig/) - .1, quest: V('v02') - .62, lui: mot('v02', /meme/) - .25 }; K.prend = V('v02') + .5; K.croque = FIN('v02') + .1; K.bouche = Math.min(K.croque + .45, V('v03') - .15); K.broie = mot('v03', /dent/) - .1; K.sal = mot('v03', /saliv/) - .05;
+  K.oeso = V('v04') - .35; K.vague = mot('v04', /muscl/); K.chute = FIN('v04') + .15; K.bain = mot('v05', /bain/) - .1; K.push = V('v06') + .1; K.muc = mot('v06', /couche/) - .1; K.paroi = mot('v06', /secret/) + .2;
+  K.intest = V('v07') - .4; K.bile = mot('v07', /bile/); K.panc = mot('v07', /pancr/); K.fin = mot('v07', /fin/) - .1; K.pagne = V('v08') - .38; K.pag = mot('v08', /plis/); K.depl = mot('v08', /depl/) - .15; K.m2 = K.depl + .4;
+  K.rec = V('v09') - .4; K.col = V('v09') + .5; K.retour = V('v10') - .5; K.troue = mot('v10', /perc/) - .1; K.bact = mot('v11', /bact/) - .15; K.anti = mot('v11', /anti/) - .1; K.creux = FIN('v11') + .35; K.att = mot('v12', /attaq/) - .1; K.ulc = mot('v12', /^c$|^c'?est/) - .1;
+  K.car = V('v13') - .4; K.pers = mot('v13', /plus/); K.nuance = FIN('v13') + .1; K.signes = V('v14') - .4; K.selles = mot('v14', /selle/) - .1; K.nat = K.selles + .5; K.hop = V('v15') - .4; K.soin = V('v15') + .1; K.exam = mot('v15', /consult/) - .1;
   const bx = 800, by = 1400 - 1.22 * 222; camA = camera([[0, 540, 790, 1], [K.croque - .4, 540, 790, 1.03], [K.croque + .02, bx, by + 30, 2.6], [K.bouche, bx, by, 13]]);
   camB = camera([[K.oeso - .3, 540, OY + 200, 1], [K.vague, 540, OY + 640, 1], [K.chute, 540, -120, 1], [V('v05') + .25, 540, 380, .98], [K.push, 540, 390, 1.02], [K.paroi, 640, 690, 9]]);
 }

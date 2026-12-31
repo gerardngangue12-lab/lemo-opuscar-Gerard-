@@ -1,7 +1,7 @@
 [
  {
   "id": "v01",
-  "text": "Votre estomac digère la viande.",
+  "text": "Votre estomac digère la viande !",
   "voice": "dr-nutrimed",
   "lang": "fr"
  },
@@ -55,7 +55,7 @@
  },
  {
   "id": "v10",
-  "text": "Mais parfois, la couche se troue.",
+  "text": "Mais parfois, la couche est percée.",
   "voice": "dr-nutrimed",
   "lang": "fr"
  },
@@ -79,7 +79,7 @@
  },
  {
   "id": "v14",
-  "text": "Douleur qui revient ? Selles noires ? N'attendez pas !",
+  "text": "Une douleur qui revient ? Des selles noires ? N'attendez pas !",
   "voice": "dr-nutrimed",
   "lang": "fr"
  },

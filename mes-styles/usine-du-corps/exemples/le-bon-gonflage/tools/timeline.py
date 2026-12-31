@@ -5,7 +5,7 @@ OUT=os.environ.get('OUT') or H+'/out'
 import soundfile as sf
 L={l['id']:l for l in json.load(open(H+'/voice/lines.json'))}
 W=json.load(open(H+'/voice/words.json'))
-PAUSE=dict(v01=.45,v02=.75,v03=.95,v04=.4,v05=.7,v06=.95,v07=.9,v08=.95,v09=.7,v10=.95,v11=1.6,v12=1.1,v13=.55,v14=.9,v15=.85)   # silence avant chaque réplique ; l'image et la musique suivent
+PAUSE=dict(v01=.45,v02=0.50,v03=0.80,v04=.4,v05=0.85,v06=0.80,v07=.9,v08=1.50,v09=0.80,v10=1.05,v11=2.20,v12=1.20,v13=.55,v14=1.45,v15=1.55)   # silence avant chaque réplique ; l'image et la musique suivent
 START={};t=0
 for i,p in PAUSE.items(): START[i]=round(t+p,2);t=START[i]+sf.info(f'{OUT}/voice/{i}.wav').duration
 N=dict(v03=1,v04=1,v05=2,v06=3,v07=3)
@@ -22,7 +22,7 @@ v09=["Cerveau, cœur, yeux, reins :|tout s'abîme."],
 v10=["Un jour, une artère se bouche.|Ou elle éclate."],
 v11=["C'est l'AVC,|l'attaque au cerveau."],
 v12=["En ville, au Cameroun,|presque un adulte sur trois|est touché."],
-v13=["La plupart|ne le savaient pas !"],
+v13=["Et la plupart|ne le savaient pas !"],
 v14=["Moins de sel, de la marche,|un suivi : ça se contrôle !"],
 v15=["C'est rapide et sans douleur.","Faites mesurer votre tension !"])
 n=lambda s:len(re.sub(r'\W','',s))

@@ -13,7 +13,7 @@ Dossier à relire par un médecin avant diffusion. Sources consultées le 30/12/
 | « Vos artères durcissent » ; cerveau, cœur, reins | OMS, même fiche : la pression durcit les artères ; atteintes du cœur, du cerveau et des reins. | Page entière |
 | « Yeux » | OMS, même fiche : troubles de la vue quand la tension est très haute. L'atteinte de la rétine est classique ; aucune source particulière n'a été relue ici. | Page entière / à valider |
 | « Une artère se bouche. Ou elle éclate. C'est l'AVC » | OMS, même fiche : l'hypertension peut rompre ou boucher les artères du cerveau et provoquer un AVC. | Page entière |
-| « En ville, au Cameroun, presque un adulte sur trois est touché. La plupart ne le savaient pas » | Kingue S. et coll., *J Clin Hypertens* 2015;17(10):819-824, doi 10.1111/jch.12604 : 15 470 personnes de 16 ans et plus, villes des 10 régions. Prévalence standardisée 29,7 % ; 14,1 % des hypertendus le savaient. | Résumé |
+| « En ville, au Cameroun, presque un adulte sur trois est touché. Et la plupart ne le savaient pas ! » | Kingue S. et coll., *J Clin Hypertens* 2015;17(10):819-824, doi 10.1111/jch.12604 : 15 470 personnes de 16 ans et plus, villes des 10 régions. Prévalence standardisée 29,7 % ; 14,1 % des hypertendus le savaient. | Résumé |
 | « Moins de sel, de la marche, un suivi : ça se contrôle » | OMS, même fiche : moins de sel, activité physique, suivi, et médicaments pour une partie des patients. | Page entière |
 | « C'est rapide et sans douleur » | OMS, même fiche : « quick and painless ». | Page entière |
 
