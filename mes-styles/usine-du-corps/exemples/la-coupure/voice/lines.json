@@ -1,0 +1,92 @@
+[
+ {
+  "id": "v01",
+  "text": "Coupure de courant ! On attend, et ça revient.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v02",
+  "text": "Mais si ça coupe dans le cerveau, n'attendez jamais !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v03",
+  "text": "Une artère se bouche, ou elle éclate : c'est l'AVC.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v04",
+  "text": "Chaque minute, près de deux millions de cellules s'éteignent.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v05",
+  "text": "Et elles ne se rallument pas.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v06",
+  "text": "Trois gestes ! Souriez : la bouche penche ?",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v07",
+  "text": "Levez les deux bras : un bras tombe ?",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v08",
+  "text": "Parlez : les mots se mélangent ?",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v09",
+  "text": "Un seul signe suffit. C'est une urgence !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v10",
+  "text": "Notez l'heure. Et partez vers un hôpital avec scanner !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v11",
+  "text": "Rien à boire, rien à manger, aucun remède.",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v12",
+  "text": "Une étude à Douala : trois patients sur quatre arrivent plus de quatre heures après !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v13",
+  "text": "Plus on arrive tôt, plus on sauve de cerveau !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v14",
+  "text": "Les signes disparaissent ? Partez quand même !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ },
+ {
+  "id": "v15",
+  "text": "L'AVC n'attend pas le matin. Partez !",
+  "voice": "dr-nutrimed",
+  "lang": "fr"
+ }
+]

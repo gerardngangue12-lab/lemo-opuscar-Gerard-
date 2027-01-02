@@ -98,6 +98,10 @@ Already used by film 5 (« Le bon gonflage », blood pressure): two identical ty
 
 Already used by film 6 (« Le secret de l'estomac », digestion): a grill and the question « why doesn't it digest itself? » as opening, a route down to the colon then straight back up to the stomach, the gut wall unfolded like a pagne to 30 m² with adults to scale as the signature shot, a seven-seat bus for the figure, masons who keep re-coating the mucus.
 
+Already used by film 7 (« La coupure », stroke): a hillside at night hit by a power cut as opening, the camera pulling out to show the hill sits inside a head, the brain as a lit town whose district goes dark house by house as the signature shot, a clock that ticks under the whole film and stops once, clocks in four chests for the figure, a night taxi that never stops.
+
+Never draw equipment under the hospital's sign (scanner, laboratory, theatre) unless the user confirms the hospital has it: the sign turns the drawing into a promise.
+
 ## 9. Medical rules
 
 - **Facts before script.** Every statement goes into `FACTS.md` with its source, what was actually read, and what the metaphor simplifies. International guidelines (WHO, IDF, learned societies) first, checked for a newer edition on the day of production.
